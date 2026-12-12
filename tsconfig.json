@@ -8,6 +8,7 @@
     "dist"
   ],
   "compilerOptions": {
+    "target": "es2025",
     "jsx": "react-jsx",
     "jsxImportSource": "react",
     "paths": {
