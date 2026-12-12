@@ -1,5 +1,4 @@
 ---
-import { ClientRouter } from "astro:transitions";
 interface Props {
   title?: string;
   description?: string;
@@ -35,9 +34,6 @@ const {
 <meta property="og:url" content={Astro.site} />
 <meta property="og:authors" content="Juliette Cordor" />
 <meta property="og:description" content={description} />
-{
-  props.ogImages?.map((image) => {
-    <meta property="og:image" content={image} />;
-  })
-}
-<ClientRouter />
+{props.ogImages?.map((image) => {
+  <meta property="og:image" content={image} />;
+})}

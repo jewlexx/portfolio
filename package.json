@@ -6,9 +6,11 @@
     "astro": "astro",
     "build": "astro build",
     "dev": "astro dev",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "astro check"
   },
   "dependencies": {
+    "@astrojs/check": "^0.9",
     "@astrojs/rss": "^4.0",
     "@contentful/rich-text-types": "^17.3",
     "@tabler/icons-react": "^3.57",
