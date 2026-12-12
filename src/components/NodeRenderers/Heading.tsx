@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import type { ReactNode } from "react";
 import { BLOCKS, Block, Inline } from "@contentful/rich-text-types";
 import { match } from "ts-pattern";
 
