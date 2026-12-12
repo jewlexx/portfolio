@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { BLOCKS, Block, Inline } from "@contentful/rich-text-types";
+import { BLOCKS, type Block, type Inline } from "@contentful/rich-text-types";
 import { match } from "ts-pattern";
 
 import { CurrentHeading } from "$/components/HeadingSelector";
